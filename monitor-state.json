@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-07T10:00:27.022845+00:00",
+  "timestamp": "2026-12-07T11:15:36.192043+00:00",
   "source": "Pionex",
   "symbol": "BTC_USDT",
   "results": {
     "60M": {
-      "trend": "UP",
-      "rsi": 63.5669369464374,
+      "trend": "SIDEWAYS / MIXED",
+      "rsi": 58.27611505134482,
       "bottom": false,
-      "close": 48091.56,
-      "volume": 2819.79879,
-      "volume_ratio": 1.6720786225258024,
+      "close": 47611.46,
+      "volume": 2547.883279,
+      "volume_ratio": 1.583215988216379,
       "support": 45552.77,
-      "resistance": 48663.24
+      "resistance": 48754.79
     },
     "4H": {
       "trend": "UP",
